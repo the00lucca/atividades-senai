@@ -1,0 +1,15 @@
+def saudar(nome, periodo="dia"):
+    if periodo == "manhã":
+        return f"Bom dia, {nome}!"
+    elif periodo == "tarde":
+        return f"Boa tarde, {nome}!"
+    elif periodo == "noite":
+        return f"Boa noite, {nome}!"
+    else:
+        return f"Bom dia, {nome}!"
+
+
+print(saudar("Ana", "manhã"))
+print(saudar("Pedro", "tarde"))
+print(saudar("Lucca", "noite"))
+print(saudar("Maria"))
