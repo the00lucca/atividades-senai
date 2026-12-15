@@ -1,0 +1,15 @@
+def calcular_desconto(valor, porcentagem):
+    desconto = valor * porcentagem / 100
+    valor_final = valor - desconto
+    return valor_final
+
+
+# Testando com 3 produtos e descontos diferentes
+produto1 = calcular_desconto(100, 10)
+produto2 = calcular_desconto(250, 15)
+produto3 = calcular_desconto(80, 20)
+
+# Exibindo os resultados com duas casas decimais
+print(f"Produto 1: R$ {produto1:.2f}")
+print(f"Produto 2: R$ {produto2:.2f}")
+print(f"Produto 3: R$ {produto3:.2f}")

@@ -9,7 +9,7 @@ def saudar(nome, periodo="dia"):
         return f"Bom dia, {nome}!"
 
 
-print(saudar("Ana", "manhã"))
-print(saudar("Pedro", "tarde"))
+print(saudar("Ana Gaby", "manhã"))
+print(saudar("Murilo", "tarde"))
 print(saudar("Lucca", "noite"))
-print(saudar("Maria"))
+print(saudar("Maria Vitoria"))
