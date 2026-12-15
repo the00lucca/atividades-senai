@@ -1,0 +1,14 @@
+def contar_vogais(texto):
+    texto = texto.lower()
+    contador = 0
+
+    for letra in texto:
+        if letra in "aeiou":
+            contador += 1
+
+    return contador
+
+
+print(contar_vogais("Ana"))
+print(contar_vogais("Programação"))
+print(contar_vogais("Olá, mundo!"))
