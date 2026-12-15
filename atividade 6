@@ -1,0 +1,16 @@
+def calcular_frete(valor_total, regiao):
+    if valor_total >= 200:
+        return 0.0
+    elif regiao == "SE":
+        return 15.00
+    elif regiao == "S" or regiao == "CO":
+        return 20.00
+    elif regiao == "NE" or regiao == "N":
+        return 30.00
+
+
+# Exemplos de utilização
+print(calcular_frete(250, "SE"))
+print(calcular_frete(100, "SE"))
+print(calcular_frete(100, "S"))
+print(calcular_frete(100, "NE"))
