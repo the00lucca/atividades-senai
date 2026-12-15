@@ -1,0 +1,19 @@
+
+def atingir_meta(meta):
+    saldo = 0
+    semanas = 0
+
+    while saldo < meta:
+        deposito = float(input("Quanto você depositou nesta semana? R$ "))
+        saldo += deposito
+        semanas += 1
+
+    return semanas
+
+
+# Exemplo de utilização
+meta = float(input("Digite o valor da sua meta: R$ "))
+
+resultado = atingir_meta(meta)
+
+print(f"Você conseguiu atingir sua meta em {resultado} semanas!")
