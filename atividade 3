@@ -1,0 +1,16 @@
+def avaliar_media(nome, nota1, nota2, nota3, nota4):
+    media = (nota1 + nota2 + nota3 + nota4) / 4
+
+    if media >= 6.0:
+        situacao = "Aprovado"
+    elif media >= 4.0:
+        situacao = "Recuperação"
+    else:
+        situacao = "Reprovado"
+
+    return f"Aluno: {nome} | Média: {media:.2f} | Situação: {situacao}"
+
+
+print(avaliar_media("Ana Gaby", 8, 7, 9, 8))
+print(avaliar_media("Maria Vitoria", 5, 4, 6, 5))
+print(avaliar_media("Lucca", 3, 2, 4, 3))
